@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wrist Gallery - Home</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        header {
+            background-color: #222;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            color: white;
+            font-size: 27px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+        }
+	
+        nav a:hover {
+            color: orange;
+        }
+
+        .hero {
+            background-color: #e8dfd1;
+            padding: 70px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #222;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background-color: orange;
+            color: black;
+        }
+
+        .products {
+            padding: 40px;
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background-color: white;
+            width: 230px;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .card h3 {
+            margin: 12px;
+        }
+
+        .price {
+            color: #a17a43;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Wrist Gallery</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="watches.html">Watches</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Welcome to Wrist Gallery</h1>
+        <p>Discover the perfect watch for your personality.</p>
+        <a href="watches.html" class="btn">Shop Now</a>
+    </section>
+
+    <section class="products">
+        <h1>Featured Watches</h1>
+
+        <div class="container">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500" alt="Classic Watch">
+                <h3>Classic Watch</h3>
+                <p class="price">₹2,499</p>
+                <a href="watches.html" class="btn">View More</a>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=500" alt="Black Watch">
+                <h3>Black Watch</h3>
+                <p class="price">₹3,199</p>
+                <a href="watches.html" class="btn">View More</a>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=500" alt="Modern Watch">
+                <h3>Modern Watch</h3>
+                <p class="price">₹2,899</p>
+                <a href="watches.html" class="btn">View More</a>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?w=500" alt="Gold Watch">
+                <h3>Gold Watch</h3>
+                <p class="price">₹3,799</p>
+                <a href="watches.html" class="btn">View More</a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Wrist Gallery. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
